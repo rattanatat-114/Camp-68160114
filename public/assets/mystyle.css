@@ -2,7 +2,7 @@
 
 body{
     font-family: "Playpen Sans Thai";
-
+    background-color: lightpink;
     border: 2cm;
 }
 
@@ -11,6 +11,7 @@ Table {
 }
 
 h1 {
+    background-color: lightpink;
     text-align: center;
     color:red;
 }
