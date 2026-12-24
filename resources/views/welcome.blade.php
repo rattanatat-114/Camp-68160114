@@ -3,14 +3,15 @@
 
 <head>
     <title>Workshop #HTML-FORM</title>
- {{-- <link rel="stylesheet" href="assets/mystyle.css"/> --}}
+    <link rel="stylesheet" href="assets/mystyle.css"/>
 </head>
 
 <body>
-    <h1>Workshop #HTML-FORM</h1>
- <link rel="stylesheet" href="assets/mystyle.css"/>
 
-    <form>
+    <h1>Workshop #HTML-FORM</h1>
+
+
+    <form >
         <table class="Table">
             <tr>
                 <td class="col">
