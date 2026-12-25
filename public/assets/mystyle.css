@@ -3,22 +3,15 @@
 body{
     font-family: "Playpen Sans Thai";
     border: 2cm;
-    background-image: url("image.jpg");
-    background-size: cover;        /* ขยายให้เต็มจอโดยไม่บิดสัดส่วน */
-    background-position: center;   /* จัดกึ่งกลางรูป */
-    background-repeat: no-repeat;  /* ไม่ให้รูปต่อซ้ำกัน */
-    background-attachment: fixed;  /* เลื่อนฟอร์มแล้วพื้นหลังอยู่กับที่ */
-    min-height: 100vh;
 }
 
 Table {
     color:rgb(255, 255, 255);
-    font-weight: 1000;
-    -webkit-text-stroke: 0.5px rgb(0, 0, 0);
     justify-self: center;
 }
 
-h1 {
+.h1 {
+
     text-align: center;
     color:red;
     background-color: lightpink;
@@ -27,9 +20,5 @@ h1 {
 
 h1:hover {
     color: rgb(255, 0, 230) !important;
-}
-
-.col {
-    font-weight: 1000;
 }
 
