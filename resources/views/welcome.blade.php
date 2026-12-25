@@ -3,6 +3,7 @@
 
 <head>
     <title>Workshop#CSS-JS</title>
+    <h1 class="text-center">Workshop_CSS_JS</h1>
     <!-- meta -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +25,6 @@
 </head>
 
 <body>
-    <div class="h1">Workshop_CSS_JS</div>
     <div class="container mt-9">
         <div class="row">
             <div class="col-2"></div>
@@ -123,6 +123,33 @@
             <div class="col-2"></div>
         </div>
     </div>
+
+    <button class="btn" oneclick="myclick()">Click me</button>
+    <script>
+        function myclick(){
+            console.log("click")
+
+        }
+    </script>
+    <script>
+
+        console.log("1)" ,"" + 1 + 0)
+        console.log("2)" ,"" - 1 + 0)
+        console.log("3)" ,true + false)
+        console.log("4)" ,6 / "3")
+        console.log("5)" ,"2" * "3")
+        console.log("6)" ,4 + 5 + "px")
+        console.log("7)" ,"$" + 4 + 5)
+        console.log("8)" ,"4" - 2)
+        console.log("9)" ,"4px" - 2)
+        console.log("10)", " -9 " + 5)
+        console.log("11)", " -9 " - 5)
+        console.log("12)", null + 1)
+        console.log("13)", undefined + 1)
+        console.log("14)", " \t \n" - 2)
+    </script>
+
+
 </body>
 
 </html>

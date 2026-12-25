@@ -5,20 +5,5 @@ body{
     border: 2cm;
 }
 
-Table {
-    color:rgb(255, 255, 255);
-    justify-self: center;
-}
 
-.h1 {
-
-    text-align: center;
-    color:red;
-    background-color: lightpink;
-
-}
-
-h1:hover {
-    color: rgb(255, 0, 230) !important;
-}
 
